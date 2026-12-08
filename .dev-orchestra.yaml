@@ -1,0 +1,20 @@
+# dev-orchestra configuration
+# Only what you set is stored; everything else follows the global layer.
+# Model families + a version policy are stored here on purpose: concrete
+# model ids are resolved by the provider adapters at run time.
+version: 1
+reviewers_extra:
+  - id: claude-frontend
+    provider: claude
+    model:
+      family: sonnet
+      version: latest
+    role: frontend
+    when:
+      paths:
+        - "popup/*"
+        - "options/*"
+        - "viewer/*"
+        - "_locales/*"
+        - "*.html"
+        - "*.css"
