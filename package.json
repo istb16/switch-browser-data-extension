@@ -8,7 +8,7 @@
     "test:e2e": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.3.0",
     "vitest": "^5.1.2"
